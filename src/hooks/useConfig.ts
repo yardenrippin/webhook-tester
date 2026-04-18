@@ -14,7 +14,7 @@ function loadConfig(): Config {
   } catch {
     // ignore
   }
-  return { baseUrl: 'http://localhost:3000', secret: '' };
+  return { baseUrl: 'https://social-trading-server-production.up.railway.app', secret: '' };
 }
 
 export function useConfig() {
